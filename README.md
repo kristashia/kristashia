@@ -1,10 +1,6 @@
 # Hi, I’m Kristashia!👋
 
-Product-minded builder working where full-stack development, UI/UX, product design, artificial intelligence and immersive tech like AR/VR meet.
-
-I build scalable, user-focused experiences with clean, thoughtful code, balancing creative design with strong systems thinking. Lately that has meant LLM-powered features: prompt design, grounding, guardrails and evaluation. From interactive UIs to full-stack apps and experimental interfaces, I enjoy turning ideas into real, usable solutions.
-
-Always designing. Always improving. Always learning.
+I am a product-minded builder with a background in computer science and an interest in the intersection of product development, UX and technology. I enjoy turning ideas into functional digital products, combining technical problem-solving with thoughtful design. My work spans web applications, AI-powered features and user-centered product experiences.
 
 
 ## Let's Connect
